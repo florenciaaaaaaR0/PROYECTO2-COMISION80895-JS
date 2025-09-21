@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planilla Digital</title>
+   <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Planilla Digital</h1>
+
+    
+    <form id="planilladigital">
+      <input type="text" id="paciente" placeholder="Nombre del Paciente" required>
+      <input type="text" id="habitacion" placeholder="Habitación" required>
+      <textarea id="informe" placeholder="Informe de enfermeria" required></textarea>
+      <input type="number" id="sistolica" placeholder="Sistólica (mmHg)" required>
+      <input type="number" id="diastolica" placeholder="Diastólica (mmHg)" required>
+      <input type="number" id="media" placeholder="Media Arterial (mmHg)" required>
+      <input type="number" id="temperatura" placeholder="Temperatura (°C)" required>
+      <input type="number" id="respiratoria" placeholder="Frecuencia Respiratoria" required>
+      <input type="number" id="cardiaca" placeholder="Frecuencia Cardiaca" required>
+      <input type="number" id="saturacion" placeholder="Saturación de Oxígeno (%)" required>
+      <button type="submit">Agregar Registro</button>
+    </form>
+
+    <div id="contenedordeplanilla"></div>
+  </div>
+
+  <script src="./app.js/app.js"></script>
+
+</body>
+</html>
